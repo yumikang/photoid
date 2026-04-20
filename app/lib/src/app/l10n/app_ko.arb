@@ -1,0 +1,13 @@
+{
+  "@@locale": "ko",
+  "appTitle": "PhotoID",
+  "homeTitle": "새 사진 만들기",
+  "specSelectTitle": "규격 선택",
+  "cameraTitle": "촬영",
+  "editorTitle": "편집",
+  "resultTitle": "완료",
+  "authTitle": "로그인",
+  "actionContinue": "계속",
+  "actionSave": "저장",
+  "actionRetry": "다시 시도"
+}

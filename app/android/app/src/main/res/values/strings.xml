@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!--
+        TODO(auth): 배포 전 실제 카카오 네이티브 앱 키로 교체.
+        Kakao Developers → 앱 설정 → 앱 키 → 네이티브 앱 키 값.
+    -->
+    <string name="kakao_app_key" translatable="false">KAKAO_NATIVE_APP_KEY_HERE</string>
+</resources>

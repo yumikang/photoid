@@ -1,0 +1,13 @@
+{
+  "@@locale": "ja",
+  "appTitle": "PhotoID",
+  "homeTitle": "新しい写真を作成",
+  "specSelectTitle": "規格を選択",
+  "cameraTitle": "撮影",
+  "editorTitle": "編集",
+  "resultTitle": "完了",
+  "authTitle": "ログイン",
+  "actionContinue": "続ける",
+  "actionSave": "保存",
+  "actionRetry": "再試行"
+}

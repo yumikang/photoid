@@ -1,0 +1,27 @@
+# Do not ship build artifacts or local state into the Docker context.
+# Keep this aligned with .gitignore — anything not committed probably
+# shouldn't go into the image.
+node_modules
+dist
+coverage
+
+# Env / secrets
+.env
+.env.*
+!.env.example
+
+# Tests & dev-only tree
+test
+vitest.config.*
+.vscode
+.idea
+.DS_Store
+
+# VCS
+.git
+.gitignore
+.github
+
+# Docs
+README.md
+*.md

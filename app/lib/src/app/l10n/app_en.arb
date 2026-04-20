@@ -1,0 +1,13 @@
+{
+  "@@locale": "en",
+  "appTitle": "PhotoID",
+  "homeTitle": "Create new photo",
+  "specSelectTitle": "Select spec",
+  "cameraTitle": "Camera",
+  "editorTitle": "Editor",
+  "resultTitle": "Done",
+  "authTitle": "Sign in",
+  "actionContinue": "Continue",
+  "actionSave": "Save",
+  "actionRetry": "Retry"
+}
